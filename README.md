@@ -36,4 +36,8 @@ The project uses the following Postman environment variables:
 | baseUrl | Base URL for Reqres API |
 | apiKey | API key for Reqres API |
 
-Before running the collection, replace apiKey with your own Reqres API key in Postman.
+### Before running the collection, replace apiKey with your own Reqres API key in Postman.
+## Test Run Result
+The full Postman collection was executed successfully.
+![Postman Test Run](docs/screenshots/reqres-api-tests.jpeg)
+![All Tests Passed](docs/screenshots/all-tests-passed.jpeg)
